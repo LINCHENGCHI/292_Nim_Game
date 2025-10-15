@@ -1,0 +1,11 @@
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\bin\Debug\netcoreapp3.1\292. Nim Game.exe
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\bin\Debug\netcoreapp3.1\292. Nim Game.deps.json
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\bin\Debug\netcoreapp3.1\292. Nim Game.runtimeconfig.json
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\bin\Debug\netcoreapp3.1\292. Nim Game.runtimeconfig.dev.json
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\bin\Debug\netcoreapp3.1\292. Nim Game.dll
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\bin\Debug\netcoreapp3.1\292. Nim Game.pdb
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\obj\Debug\netcoreapp3.1\292. Nim Game.csprojAssemblyReference.cache
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\obj\Debug\netcoreapp3.1\292. Nim Game.AssemblyInfoInputs.cache
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\obj\Debug\netcoreapp3.1\292. Nim Game.AssemblyInfo.cs
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\obj\Debug\netcoreapp3.1\292. Nim Game.dll
+C:\Users\Administrator\Desktop\292. Nim Game\292. Nim Game\obj\Debug\netcoreapp3.1\292. Nim Game.pdb
